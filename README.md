@@ -19,6 +19,11 @@ What started as a simple console-based Java evolved into a graphical desktop app
 - Input Validation and exception handling
 - Next and Exit controls
 
+## GamePlay Screenshots
+<img width="444" height="296" alt="Screen Shot 2026-12-17 at 9 08 06 PM" src="https://github.com/user-attachments/assets/4fb7ec56-a348-43db-a9ad-a6fbce6784aa" />
+<img width="441" height="293" alt="Screen Shot 2026-12-17 at 9 08 28 PM" src="https://github.com/user-attachments/assets/8e014ddc-94fa-49c0-91b0-127c87a9fc61" />
+
+
 ## Technologies used 
 
 - Java 21
